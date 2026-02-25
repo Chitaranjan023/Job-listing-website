@@ -1,1 +1,1 @@
-# Job-listing-website
+The Job Listing Website project helps students understand real-world web development concepts by combining design, responsiveness, and interactivity into a functional application. It serves as a foundation for building more advanced job portals or full-stack web applications in the future.
